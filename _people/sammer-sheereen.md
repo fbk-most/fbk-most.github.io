@@ -1,11 +1,11 @@
 ---
 name: "Sammer Sheereen"
 position: "Research Assistant"
-status: "current"
+status: "alumni"
 image: "/assets/images/people/sammer-sheereen.jpeg"
 github: "ssheereen"
 order: 3
-vis-order: 9
+vis-order: 6
 ---
 
 Sammer Sheereen is a Research Assistant at the [MoST research unit](/), where she is working in the field of Urban data analysis, with specific focus on slow mobility.
