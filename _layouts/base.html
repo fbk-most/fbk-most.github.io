@@ -53,10 +53,12 @@
     <ul class="nav-drawer__links">
       <li><a href="{{ '/' | relative_url }}" {% if page.current_page == "home" %}class="active"{% endif %}>Home</a></li>
       <li>
-        <a href="{{ '/research/' | relative_url }}" {% if page.current_page == "research" %}class="active"{% endif %}>Research & Projects</a>
+        <a href="{{ '/projects/' | relative_url }}" {% if page.current_page == "projects" or page.current_page == "resources" or page.current_page == "publications" %}class="active"{% endif %}>Research</a>
         <ul class="nav-drawer__sub">
-          <li><a href="{{ '/research/#projects' | relative_url }}">Projects</a></li>
-          <li><a href="{{ '/research/#resources' | relative_url }}">Resources</a></li>
+          <li><a href="{{ '/projects/#projects' | relative_url }}">Ongoing projects</a></li>
+          <li><a href="{{ '/projects/#past-projects' | relative_url }}">Past projects</a></li>
+          <li><a href="{{ '/resources/' | relative_url }}">Resources</a></li>
+          <li><a href="{{ '/publications/' | relative_url }}">Publications</a></li>
         </ul>
       </li>
       <li>

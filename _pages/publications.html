@@ -1,0 +1,75 @@
+---
+layout: base
+title: Publications
+permalink: /publications/
+current_page: publications
+---
+
+<link rel="stylesheet" href="{{ '/assets/css/publications.css' | relative_url }}">
+
+{% assign type_labels = "journal:Journal|conference:Conference|preprint:Preprint|book-chapter:Book chapter|thesis:Thesis" | split: "|" %}
+{% assign pubs_by_year = site.data.publications | group_by: "year" | sort: "name" | reverse %}
+
+<section class="content" id="publications">
+  <h2>Publications</h2>
+  <p class="pubs-intro">
+    Here you will find the list of scientific publications by members of the MoST research unit.
+  </p>
+
+  <div class="most-section pubs-section">
+  {% for group in pubs_by_year %}
+  <div class="pubs-year">
+    <h3 class="pubs-year__label">{{ group.name }}</h3>
+
+    <ol class="pubs-year__list">
+      {% for pub in group.items %}
+      {% assign type_label = pub.type | capitalize %}
+      {% for entry in type_labels %}
+        {% assign kv = entry | split: ":" %}
+        {% if kv[0] == pub.type %}{% assign type_label = kv[1] %}{% endif %}
+      {% endfor %}
+
+      <li class="pub-card block_colored pub-card--{{ pub.type | default: 'other' }}">
+        <div class="pub-card__meta">
+          <span class="pub-badge">{{ type_label }}</span>
+          {% if pub.project %}<span class="pub-project"><i class="fa-solid fa-diagram-project"></i> {{ pub.project }}</span>{% endif %}
+        </div>
+
+        <h4 class="pub-card__title">{{ pub.title }}</h4>
+
+        {% if pub.authors and pub.authors.size > 0 %}
+        <p class="pub-card__authors">
+          {% for author in pub.authors %}
+            {% assign member = site.people | where: "name", author | first %}
+            {% if member %}<a href="{{ member.url | relative_url }}" class="pub-author--most">{{ author }}</a>{% else %}{{ author }}{% endif %}{% unless forloop.last %}, {% endunless %}
+          {% endfor %}
+        </p>
+        {% endif %}
+
+        <p class="pub-card__venue">
+          <i class="fa-regular fa-bookmark"></i>
+          <em>{{ pub.venue }}</em>{% if pub.note %} · {{ pub.note }}{% endif %} · {{ pub.year }}
+        </p>
+
+        {% if pub.links %}
+        <div class="pub-card__links">
+          {% for link in pub.links %}
+            {% case link.label %}
+              {% when "PDF" %}{% assign icon = "fa-regular fa-file-pdf" %}
+              {% when "Code" %}{% assign icon = "fa-brands fa-github" %}
+              {% when "DOI" %}{% assign icon = "fa-solid fa-link" %}
+              {% when "Slides" %}{% assign icon = "fa-solid fa-person-chalkboard" %}
+              {% when "Conference" %}{% assign icon = "fa-solid fa-users" %}
+              {% else %}{% assign icon = "fa-solid fa-arrow-up-right-from-square" %}
+            {% endcase %}
+            <a class="link-btn" href="{{ link.url }}" target="_blank" rel="noopener"><i class="{{ icon }}"></i> {{ link.label }}</a>
+          {% endfor %}
+        </div>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+  {% endfor %}
+  </div>
+</section>

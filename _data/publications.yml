@@ -1,0 +1,52 @@
+# Publications shown on /publications/ (newest first).
+#
+# Fields:
+#   title    (required)
+#   authors  list of names; names listed in `most_authors` are highlighted
+#   year     (required) used to group entries
+#   type     journal | conference | preprint | book-chapter | thesis
+#   venue    journal / conference / repository name
+#   note     optional short extra line (e.g. "Rome, Italy")
+#   project  optional related project name (shown as a tag)
+#   links    list of {label, url}; common labels: arXiv, PDF, DOI, Code, Slides
+
+- title: "Evaluating Impacts of Traffic Regulations in Complex Mobility Systems Using Scenario-Based Simulations"
+  authors: ["Arianna Burzacchi", "Marco Pistore"]
+  year: 2026
+  type: journal
+  venue: "Transport Policy"
+  project: "Bologna Digital Twin"
+  links:
+    - { label: "Article", url: "https://www.sciencedirect.com/science/article/pii/S0967070X26003914" }
+    - { label: "arXiv", url: "https://arxiv.org/abs/2601.07735" }
+
+- title: "Differentiated Imputation of Sporadic and Clustered Missing Values in Traffic Time Series"
+  authors: ["Marko P'yeshchyk", "Arianna Burzacchi", "Marco Pistore"]
+  year: 2026
+  type: book-chapter
+  project: "Bologna Digital Twin"
+  venue: "Statistical Science: From Theory to Applied Research IV (Italian Statistical Society Series on Advances in Statistics)"
+  note: "SIS-FENStatS 2026, Rome, Italy"
+  links:
+    - { label: "Article", url: "https://link.springer.com/chapter/10.1007/978-3-032-30665-4_54" }
+    - { label: "Conference", url: "https://sis2026.sis-statistica.it/" }
+
+- title: "Towards Civic Digital Twins: Co-Design the Citizen-Centric Future of Bologna"
+  authors: ["Massimiliano Luca", "Bruno Lepri", "Riccardo Gallotti", "Stefania Paolazzi", "Mauro Bigi", "Marco Pistore"]
+  year: 2026
+  type: journal
+  venue: "Frontiers in Big Data"
+  project: "Bologna Digital Twin"
+  links:
+    - { label: "Article", url: "https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2026.2042880/full" }
+    - { label: "arXiv", url: "https://arxiv.org/abs/2412.06328" }
+
+- title: "Prossimità urbana e innovazione tecnologica: L’approccio incrementale del Gemello Digitale di Bologna"
+  authors: ["Mirko Degli Esposti", "Chiara Dellacasa", "Stefania Paolazzi", "Marco Pistore"]
+  year: 2023
+  type: book-chapter
+  project: "Bologna Digital Twin"
+  venue: "Prossimità. Il benessere nella città del futuro (ed. Saverio Mecca)"
+  note: "didapress, Dipartimento di Architettura, Università degli Studi di Firenze · pp. 375–378 · ISBN 9788833382159"
+  links:
+    - { label: "Book", url: "https://didapress.it/pubblicazione/prossimita" }

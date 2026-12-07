@@ -558,3 +558,23 @@ footer {
   font-size: 1rem;
   line-height: 1.45;
 }
+
+/* Icon link buttons (publications, resources) */
+.link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid var(--fbk-blue);
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--fbk-blue);
+  text-decoration: none;
+  transition: background var(--transition), color var(--transition);
+}
+
+.link-btn:hover {
+  background: var(--fbk-blue);
+  color: #fff;
+}
