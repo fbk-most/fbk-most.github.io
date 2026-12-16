@@ -133,7 +133,7 @@
     "DESCRIPTION": "<p>MoST joined the Digital Society center at FBK to present four of our recently started projects advancing Digital Twin technology&mdash;with our distinctive focus on social dynamics and participatory science.</p><p>Our team and collaborators unveiled:</p><ul><li><strong>TERRAE</strong> &mdash; Digital Twins-Enabled Rural Resilience in Agriculture and Forestry</li><li><strong>HARMONIE</strong> &mdash; Health Assessment Refinement for Mitigating Noise and Air Quality Effects</li><li><strong>AIxPA 2026</strong> &mdash; Artificial Intelligence for Public Administrations</li><li><strong>ECHO TWIN</strong> &mdash; Edge-Cloud-HPC Optimized Twins Based on Workflow-Enhanced Inference Networks</li></ul><p>These initiatives explore how digital technologies can address real-world challenges&mdash;from rural sustainability to air quality monitoring to public sector innovation. The common thread? Bridging computational sophistication with practical, human-centered outcomes.</p><p>We're genuinely excited about what lies ahead and look forward to sharing progress with you!</p>",
     "Link": "",
     "Image": "/assets/images/news/DIGISprojectpresentation.webp",
-    "Priority": 10
+    "Priority": 8
   },
   {
     "TITLE": "Filling the Gaps: New Method Tackles Missing Data in Traffic Sensors",
@@ -218,9 +218,17 @@
   {
     "TITLE": "Event: Città digitali, decisioni umane",
     "DATE": "2026-12-09",
-    "DESCRIPTION": "<p>What if a city could test its decisions before making them?</p><p>Join us on <b>Wednesday 9 December at 18:00</b> at the Officina dell'autonomia (Via Tommaso Gar 29, Trento) for a talk on design, data and participatory design.</p><p>Urban Digital Twins make it possible to analyse, model and simulate the dynamics of cities, supporting better-informed decisions. But how do we design tools that truly meet the needs of the people who use them?</p><p>Arianna Burzacchi and Maja Dall'Acqua (MoST) and Giulia Deppieri from Fondazione Bruno Kessler will share the experience of Bologna's Civic Digital Twin, focusing on the liveability of the historic city centre: how stakeholder engagement and participatory design contributed to developing a people-centred technological solution.</p><p>The talk is in Italian. Participation is free, with registration required.</p>\",",
-    "Link": "https://www.eventbrite.it/e/biglietti-citta-digitali-decisioni-umane-2005905002861",
+    "DESCRIPTION": "<p>What if a city could test its decisions before making them?</p><p>On Wednesday 9 December at the Officina dell'autonomia (Via Tommaso Gar 29, Trento) we gave a talk on design, data and participatory design.</p><p>Urban Digital Twins make it possible to analyse, model and simulate the dynamics of cities, supporting better-informed decisions. But how do we design tools that truly meet the needs of the people who use them?</p><p>Arianna Burzacchi and Maja Dall'Acqua (MoST) and Giulia Deppieri from Fondazione Bruno Kessler shared the experience of Bologna's Civic Digital Twin, focusing on the liveability of the historic city centre: how stakeholder engagement and participatory design contributed to developing a people-centred technological solution.</p>\"",
+    "Link": "",
     "Image": "/assets/images/news/event09122026.webp",
-    "Priority": 6
+    "Priority": 10
+  },
+  {
+    "TITLE": "DIGIS Demo Day",
+    "DATE": "2026-12-15",
+    "DESCRIPTION": "<p> MoST took part in the DIGIS Demo Day, a day spent with researchers from across the DIGIS center of FBK to share what we've been working on and see what our colleagues are building.</p><p>We presented our work through talks, posters and live demos, covering:<li>    <ul>Civic Digital Twins in urban context: heat-related risk management, vehicle traffic congestion and emissions, livability of the city center, and more;</ul>    <ul>Rural Digital Twins: model rural areas, woodland management, agriculture, climate change, and more.</ul></li></p><p>Talking with colleagues about our work and comparing it with what other groups are doing was great, and it motivates us to keep going!</p>",
+    "Link": "",
+    "Image": "/assets/images/news/2026DIGIS.jpg",
+    "Priority": 10
   }
 ]

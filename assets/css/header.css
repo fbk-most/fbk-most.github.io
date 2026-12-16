@@ -234,7 +234,7 @@ header {
 
   /* Switch to vertical FBK logo */
   .fbk-logo {
-    content: url('/static/images/logos/FBK_Logo_Vertical_white.png');
+    content: url('../images/logos/FBK_Logo_Vertical_white.png');
     height: 44px !important;
   }
 
