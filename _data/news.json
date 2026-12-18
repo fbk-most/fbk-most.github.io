@@ -5,7 +5,7 @@
     "DESCRIPTION": "This is the beginning of our online presence. We're building a new website describing our research unit and its activities! We will use this first blog post to understand how to use the <a href=\\\"https://jekyllrb.com/\\\">Jekyll</a> static site generator and customize it to our publishing needs. We will therefore frequently change the content of this blog post to reflect our progress in setting up the website and to experiment with different features.",
     "Link": "",
     "Image": "/assets/images/news/Keyboard_Franceschini_cropped.webp",
-    "Priority": 8
+    "Priority": 5
   },
   {
     "TITLE": "Congratulations on Jesus PhD Defense!",
@@ -13,7 +13,7 @@
     "DESCRIPTION": "We are thrilled to congratulate our colleague Jesus, who was awarded Cum Laude after successfully defending his PhD thesis! We are sure that this is just the start of a brilliant research career.<br>The thesis titled \"An Agent Based Journey in Social Systems Research\" was developed under the supervision of Jose J. Ramasco and Sandro Meloni from IFISC at the University of the Balearic Islands.",
     "Link": "",
     "Image": "/assets/images/news/Jesus-defense.webp",
-    "Priority": 8
+    "Priority": 5
   },
   {
     "TITLE": "Unveiling Our New Research Group Logo",
@@ -21,7 +21,7 @@
     "DESCRIPTION": "We are proud to share the result of a collaborative journey that blends structure and complexity into a logo the fully represents us.<br>Creating our new logo was an iterative, collaborative process, reflecting the spirit of our research group. We ultimately chose a <b>hexagon</b> to represent connections, structure, and the modeling at the heart of our work. Inside, the <b>\"stretch and fold\" pattern</b> - drawn from ideas in chaos theory and fractals - symbolizes how simple rules can generate complex, intricate behavior. Just as in chaotic systems, this motif combines expansion and folding to create dynamic patterns within an orderly framework, mirroring the interplay of order and complexity in our research.",
     "Link": "",
     "Image": "/assets/images/news/logo-news.webp",
-    "Priority": 10
+    "Priority": 5
   },
   {
     "TITLE": "HARMONIE project kick-off!",
