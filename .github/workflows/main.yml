@@ -17,7 +17,9 @@ jobs:
       - name: Checkout repo
         uses: actions/checkout@v4
         with:
-          persist-credentials: true
+          # Push with the deploy key: it is on the "main-writers" ruleset bypass list,
+          # while the default GITHUB_TOKEN cannot be.
+          ssh-key: ${{ secrets.NEWS_DEPLOY_KEY }}
 
       - name: Set up Python
         uses: actions/setup-python@v4
